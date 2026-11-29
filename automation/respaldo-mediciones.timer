@@ -1,0 +1,10 @@
+[Unit]
+Description=Temporizador del demonio de mediciones
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=1min
+Unit=respaldo-mediciones.service
+
+[Install]
+WantedBy=timers.target

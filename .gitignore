@@ -1,0 +1,6 @@
+*.env
+*.conf
+rclone.conf
+*.sql.gz
+*.log
+__pycache__/
